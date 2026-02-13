@@ -820,29 +820,8 @@
     <value>Generatore di profili host SSH</value>
     <comment>The display name of a dynamic profile generator for SSH hosts</comment>
   </data>
-  <data name="DismissSelectionActionArgumentLocalized" xml:space="preserve">
-    <value>Ignora selezione</value>
-  </data>
-  <data name="SingleLineActionArgumentLocalized" xml:space="preserve">
-    <value>Riga singola</value>
-  </data>
-  <data name="WithControlSequencesActionArgumentLocalized" xml:space="preserve">
-    <value>Con sequenze di controllo</value>
-  </data>
-  <data name="CopyFormattingActionArgumentLocalized" xml:space="preserve">
-    <value>Copia formattazione</value>
-  </data>
-  <data name="TabIndexActionArgumentLocalized" xml:space="preserve">
-    <value>Indice scheda</value>
-  </data>
   <data name="WindowActionArgumentLocalized" xml:space="preserve">
     <value>Finestra</value>
-  </data>
-  <data name="ResizeDirectionActionArgumentLocalized" xml:space="preserve">
-    <value>Direzione ridimensionamento</value>
-  </data>
-  <data name="FocusDirectionActionArgumentLocalized" xml:space="preserve">
-    <value>Direzione messa a fuoco</value>
   </data>
   <data name="DirectionActionArgumentLocalized" xml:space="preserve">
     <value>Direzione</value>
@@ -856,21 +835,6 @@
   <data name="TargetActionArgumentLocalized" xml:space="preserve">
     <value>Destinazione</value>
   </data>
-  <data name="IsFocusModeActionArgumentLocalized" xml:space="preserve">
-    <value>È modalità messa a fuoco</value>
-  </data>
-  <data name="IsMaximizedActionArgumentLocalized" xml:space="preserve">
-    <value>È ingrandito</value>
-  </data>
-  <data name="IsFullScreenActionArgumentLocalized" xml:space="preserve">
-    <value>È a schermo intero</value>
-  </data>
-  <data name="SchemeNameActionArgumentLocalized" xml:space="preserve">
-    <value>Nome schema</value>
-  </data>
-  <data name="TabColorActionArgumentLocalized" xml:space="preserve">
-    <value>Colore scheda</value>
-  </data>
   <data name="TitleActionArgumentLocalized" xml:space="preserve">
     <value>Titolo</value>
   </data>
@@ -880,29 +844,14 @@
   <data name="IndexActionArgumentLocalized" xml:space="preserve">
     <value>Indice</value>
   </data>
-  <data name="RowsToScrollActionArgumentLocalized" xml:space="preserve">
-    <value>Righe da scorrere</value>
-  </data>
   <data name="ColorActionArgumentLocalized" xml:space="preserve">
     <value>Colore</value>
-  </data>
-  <data name="LaunchModeActionArgumentLocalized" xml:space="preserve">
-    <value>Modalità di avvio</value>
   </data>
   <data name="NameActionArgumentLocalized" xml:space="preserve">
     <value>Nome</value>
   </data>
-  <data name="KeyChordActionArgumentLocalized" xml:space="preserve">
-    <value>Combinazione di tasti</value>
-  </data>
   <data name="SourceActionArgumentLocalized" xml:space="preserve">
     <value>Origine</value>
-  </data>
-  <data name="UseCommandlineActionArgumentLocalized" xml:space="preserve">
-    <value>Usa Commandline</value>
-  </data>
-  <data name="SwitcherModeActionArgumentLocalized" xml:space="preserve">
-    <value>Modalità commutazione</value>
   </data>
   <data name="QueryUrlActionArgumentLocalized" xml:space="preserve">
     <value>URL query</value>
@@ -912,12 +861,6 @@
   </data>
   <data name="MonitorActionArgumentLocalized" xml:space="preserve">
     <value>Monitora</value>
-  </data>
-  <data name="ToggleVisibilityActionArgumentLocalized" xml:space="preserve">
-    <value>Attiva/Disattiva visibilità</value>
-  </data>
-  <data name="DropdownDurationActionArgumentLocalized" xml:space="preserve">
-    <value>Durata menu a discesa</value>
   </data>
   <data name="IdActionArgumentLocalized" xml:space="preserve">
     <value>ID</value>
@@ -940,40 +883,10 @@
   <data name="BackgroundActionArgumentLocalized" xml:space="preserve">
     <value>Sfondo</value>
   </data>
-  <data name="MatchModeActionArgumentLocalized" xml:space="preserve">
-    <value>Modalità corrispondenza</value>
-  </data>
-  <data name="StartingDirectoryActionArgumentLocalized" xml:space="preserve">
-    <value>Directory iniziale</value>
-  </data>
-  <data name="TabTitleActionArgumentLocalized" xml:space="preserve">
-    <value>Titolo scheda</value>
-  </data>
-  <data name="ProfileIndexActionArgumentLocalized" xml:space="preserve">
-    <value>Indice profilo</value>
-  </data>
   <data name="ProfileActionArgumentLocalized" xml:space="preserve">
     <value>Profilo</value>
   </data>
-  <data name="SuppressApplicationTitleActionArgumentLocalized" xml:space="preserve">
-    <value>Sopprimi titolo applicazione</value>
-  </data>
-  <data name="ColorSchemeActionArgumentLocalized" xml:space="preserve">
-    <value>Combinazione colori</value>
-  </data>
   <data name="ElevateActionArgumentLocalized" xml:space="preserve">
     <value>Eleva</value>
-  </data>
-  <data name="ReloadEnvironmentVariablesActionArgumentLocalized" xml:space="preserve">
-    <value>Ricarica variabili di ambiente</value>
-  </data>
-  <data name="SplitDirectionActionArgumentLocalized" xml:space="preserve">
-    <value>Direzione divisione</value>
-  </data>
-  <data name="SplitModeActionArgumentLocalized" xml:space="preserve">
-    <value>Modalità divisione</value>
-  </data>
-  <data name="SplitSizeActionArgumentLocalized" xml:space="preserve">
-    <value>Dimensione suddivisione</value>
   </data>
 </root>

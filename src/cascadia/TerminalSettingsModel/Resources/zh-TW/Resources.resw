@@ -820,29 +820,8 @@
     <value>SSH 主機設定檔產生器</value>
     <comment>The display name of a dynamic profile generator for SSH hosts</comment>
   </data>
-  <data name="DismissSelectionActionArgumentLocalized" xml:space="preserve">
-    <value>關閉選取範圍</value>
-  </data>
-  <data name="SingleLineActionArgumentLocalized" xml:space="preserve">
-    <value>單一行</value>
-  </data>
-  <data name="WithControlSequencesActionArgumentLocalized" xml:space="preserve">
-    <value>使用控制項順序</value>
-  </data>
-  <data name="CopyFormattingActionArgumentLocalized" xml:space="preserve">
-    <value>複製格式設定</value>
-  </data>
-  <data name="TabIndexActionArgumentLocalized" xml:space="preserve">
-    <value>標籤索引</value>
-  </data>
   <data name="WindowActionArgumentLocalized" xml:space="preserve">
     <value>視窗</value>
-  </data>
-  <data name="ResizeDirectionActionArgumentLocalized" xml:space="preserve">
-    <value>調整大小方向</value>
-  </data>
-  <data name="FocusDirectionActionArgumentLocalized" xml:space="preserve">
-    <value>焦點方向</value>
   </data>
   <data name="DirectionActionArgumentLocalized" xml:space="preserve">
     <value>方向</value>
@@ -856,21 +835,6 @@
   <data name="TargetActionArgumentLocalized" xml:space="preserve">
     <value>目標</value>
   </data>
-  <data name="IsFocusModeActionArgumentLocalized" xml:space="preserve">
-    <value>為焦點模式</value>
-  </data>
-  <data name="IsMaximizedActionArgumentLocalized" xml:space="preserve">
-    <value>已最大化</value>
-  </data>
-  <data name="IsFullScreenActionArgumentLocalized" xml:space="preserve">
-    <value>為全螢幕</value>
-  </data>
-  <data name="SchemeNameActionArgumentLocalized" xml:space="preserve">
-    <value>配置名稱</value>
-  </data>
-  <data name="TabColorActionArgumentLocalized" xml:space="preserve">
-    <value>索引標籤色彩</value>
-  </data>
   <data name="TitleActionArgumentLocalized" xml:space="preserve">
     <value>標題</value>
   </data>
@@ -880,29 +844,14 @@
   <data name="IndexActionArgumentLocalized" xml:space="preserve">
     <value>索引</value>
   </data>
-  <data name="RowsToScrollActionArgumentLocalized" xml:space="preserve">
-    <value>要捲動的資料列</value>
-  </data>
   <data name="ColorActionArgumentLocalized" xml:space="preserve">
     <value>顏色</value>
-  </data>
-  <data name="LaunchModeActionArgumentLocalized" xml:space="preserve">
-    <value>啟動模式</value>
   </data>
   <data name="NameActionArgumentLocalized" xml:space="preserve">
     <value>名稱</value>
   </data>
-  <data name="KeyChordActionArgumentLocalized" xml:space="preserve">
-    <value>按鍵同步選取</value>
-  </data>
   <data name="SourceActionArgumentLocalized" xml:space="preserve">
     <value>來源</value>
-  </data>
-  <data name="UseCommandlineActionArgumentLocalized" xml:space="preserve">
-    <value>使用命令列</value>
-  </data>
-  <data name="SwitcherModeActionArgumentLocalized" xml:space="preserve">
-    <value>切換器模式</value>
   </data>
   <data name="QueryUrlActionArgumentLocalized" xml:space="preserve">
     <value>查詢 URL</value>
@@ -912,12 +861,6 @@
   </data>
   <data name="MonitorActionArgumentLocalized" xml:space="preserve">
     <value>監視</value>
-  </data>
-  <data name="ToggleVisibilityActionArgumentLocalized" xml:space="preserve">
-    <value>切換可見度</value>
-  </data>
-  <data name="DropdownDurationActionArgumentLocalized" xml:space="preserve">
-    <value>下拉式清單持續時間</value>
   </data>
   <data name="IdActionArgumentLocalized" xml:space="preserve">
     <value>識別碼</value>
@@ -940,40 +883,10 @@
   <data name="BackgroundActionArgumentLocalized" xml:space="preserve">
     <value>背景</value>
   </data>
-  <data name="MatchModeActionArgumentLocalized" xml:space="preserve">
-    <value>比對模式</value>
-  </data>
-  <data name="StartingDirectoryActionArgumentLocalized" xml:space="preserve">
-    <value>起始目錄</value>
-  </data>
-  <data name="TabTitleActionArgumentLocalized" xml:space="preserve">
-    <value>索引標籤標題</value>
-  </data>
-  <data name="ProfileIndexActionArgumentLocalized" xml:space="preserve">
-    <value>設定檔索引</value>
-  </data>
   <data name="ProfileActionArgumentLocalized" xml:space="preserve">
     <value>設定檔</value>
   </data>
-  <data name="SuppressApplicationTitleActionArgumentLocalized" xml:space="preserve">
-    <value>隱藏應用程式標題</value>
-  </data>
-  <data name="ColorSchemeActionArgumentLocalized" xml:space="preserve">
-    <value>色彩配置</value>
-  </data>
   <data name="ElevateActionArgumentLocalized" xml:space="preserve">
     <value>提升</value>
-  </data>
-  <data name="ReloadEnvironmentVariablesActionArgumentLocalized" xml:space="preserve">
-    <value>重新載入環境變數</value>
-  </data>
-  <data name="SplitDirectionActionArgumentLocalized" xml:space="preserve">
-    <value>分割方向</value>
-  </data>
-  <data name="SplitModeActionArgumentLocalized" xml:space="preserve">
-    <value>分割模式</value>
-  </data>
-  <data name="SplitSizeActionArgumentLocalized" xml:space="preserve">
-    <value>分割大小</value>
   </data>
 </root>

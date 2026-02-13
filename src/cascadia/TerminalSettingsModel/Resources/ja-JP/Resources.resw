@@ -820,29 +820,8 @@
     <value>SSH ホスト プロファイル ジェネレーター</value>
     <comment>The display name of a dynamic profile generator for SSH hosts</comment>
   </data>
-  <data name="DismissSelectionActionArgumentLocalized" xml:space="preserve">
-    <value>選択を解除する</value>
-  </data>
-  <data name="SingleLineActionArgumentLocalized" xml:space="preserve">
-    <value>1 行表示</value>
-  </data>
-  <data name="WithControlSequencesActionArgumentLocalized" xml:space="preserve">
-    <value>制御シーケンスを使用</value>
-  </data>
-  <data name="CopyFormattingActionArgumentLocalized" xml:space="preserve">
-    <value>書式設定をコピー</value>
-  </data>
-  <data name="TabIndexActionArgumentLocalized" xml:space="preserve">
-    <value>Tab Index</value>
-  </data>
   <data name="WindowActionArgumentLocalized" xml:space="preserve">
     <value>ウィンドウ</value>
-  </data>
-  <data name="ResizeDirectionActionArgumentLocalized" xml:space="preserve">
-    <value>サイズ変更方向</value>
-  </data>
-  <data name="FocusDirectionActionArgumentLocalized" xml:space="preserve">
-    <value>フォーカス方向</value>
   </data>
   <data name="DirectionActionArgumentLocalized" xml:space="preserve">
     <value>方向</value>
@@ -856,21 +835,6 @@
   <data name="TargetActionArgumentLocalized" xml:space="preserve">
     <value>ターゲット</value>
   </data>
-  <data name="IsFocusModeActionArgumentLocalized" xml:space="preserve">
-    <value>フォーカス モード</value>
-  </data>
-  <data name="IsMaximizedActionArgumentLocalized" xml:space="preserve">
-    <value>最大化しました</value>
-  </data>
-  <data name="IsFullScreenActionArgumentLocalized" xml:space="preserve">
-    <value>全画面表示</value>
-  </data>
-  <data name="SchemeNameActionArgumentLocalized" xml:space="preserve">
-    <value>スキーム名</value>
-  </data>
-  <data name="TabColorActionArgumentLocalized" xml:space="preserve">
-    <value>シート見出しの色</value>
-  </data>
   <data name="TitleActionArgumentLocalized" xml:space="preserve">
     <value>タイトル</value>
   </data>
@@ -880,29 +844,14 @@
   <data name="IndexActionArgumentLocalized" xml:space="preserve">
     <value>インデックス</value>
   </data>
-  <data name="RowsToScrollActionArgumentLocalized" xml:space="preserve">
-    <value>スクロールする行数</value>
-  </data>
   <data name="ColorActionArgumentLocalized" xml:space="preserve">
     <value>色</value>
-  </data>
-  <data name="LaunchModeActionArgumentLocalized" xml:space="preserve">
-    <value>起動モード</value>
   </data>
   <data name="NameActionArgumentLocalized" xml:space="preserve">
     <value>名前</value>
   </data>
-  <data name="KeyChordActionArgumentLocalized" xml:space="preserve">
-    <value>キー コード</value>
-  </data>
   <data name="SourceActionArgumentLocalized" xml:space="preserve">
     <value>ソース</value>
-  </data>
-  <data name="UseCommandlineActionArgumentLocalized" xml:space="preserve">
-    <value>コマンドラインを使用する</value>
-  </data>
-  <data name="SwitcherModeActionArgumentLocalized" xml:space="preserve">
-    <value>スイッチャー モード</value>
   </data>
   <data name="QueryUrlActionArgumentLocalized" xml:space="preserve">
     <value>クエリの URL</value>
@@ -912,12 +861,6 @@
   </data>
   <data name="MonitorActionArgumentLocalized" xml:space="preserve">
     <value>モニター</value>
-  </data>
-  <data name="ToggleVisibilityActionArgumentLocalized" xml:space="preserve">
-    <value>表示の切り替え</value>
-  </data>
-  <data name="DropdownDurationActionArgumentLocalized" xml:space="preserve">
-    <value>ドロップダウンの期間</value>
   </data>
   <data name="IdActionArgumentLocalized" xml:space="preserve">
     <value>ID</value>
@@ -940,40 +883,10 @@
   <data name="BackgroundActionArgumentLocalized" xml:space="preserve">
     <value>背景</value>
   </data>
-  <data name="MatchModeActionArgumentLocalized" xml:space="preserve">
-    <value>一致モード</value>
-  </data>
-  <data name="StartingDirectoryActionArgumentLocalized" xml:space="preserve">
-    <value>開始ディレクトリ</value>
-  </data>
-  <data name="TabTitleActionArgumentLocalized" xml:space="preserve">
-    <value>タブのタイトル</value>
-  </data>
-  <data name="ProfileIndexActionArgumentLocalized" xml:space="preserve">
-    <value>プロファイル インデックス</value>
-  </data>
   <data name="ProfileActionArgumentLocalized" xml:space="preserve">
     <value>プロファイル</value>
   </data>
-  <data name="SuppressApplicationTitleActionArgumentLocalized" xml:space="preserve">
-    <value>アプリケーション タイトルを表示しない</value>
-  </data>
-  <data name="ColorSchemeActionArgumentLocalized" xml:space="preserve">
-    <value>配色</value>
-  </data>
   <data name="ElevateActionArgumentLocalized" xml:space="preserve">
     <value>昇格</value>
-  </data>
-  <data name="ReloadEnvironmentVariablesActionArgumentLocalized" xml:space="preserve">
-    <value>環境変数を再度読み込む</value>
-  </data>
-  <data name="SplitDirectionActionArgumentLocalized" xml:space="preserve">
-    <value>分割方向</value>
-  </data>
-  <data name="SplitModeActionArgumentLocalized" xml:space="preserve">
-    <value>分割モード</value>
-  </data>
-  <data name="SplitSizeActionArgumentLocalized" xml:space="preserve">
-    <value>分割サイズ</value>
   </data>
 </root>

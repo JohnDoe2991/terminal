@@ -820,29 +820,8 @@
     <value>Генератор профилей узлов SSH</value>
     <comment>The display name of a dynamic profile generator for SSH hosts</comment>
   </data>
-  <data name="DismissSelectionActionArgumentLocalized" xml:space="preserve">
-    <value>Закрыть выделение</value>
-  </data>
-  <data name="SingleLineActionArgumentLocalized" xml:space="preserve">
-    <value>Одна строка</value>
-  </data>
-  <data name="WithControlSequencesActionArgumentLocalized" xml:space="preserve">
-    <value>С последовательностями управления</value>
-  </data>
-  <data name="CopyFormattingActionArgumentLocalized" xml:space="preserve">
-    <value>Копировать формат</value>
-  </data>
-  <data name="TabIndexActionArgumentLocalized" xml:space="preserve">
-    <value>Индекс перехода по клавише TAB</value>
-  </data>
   <data name="WindowActionArgumentLocalized" xml:space="preserve">
     <value>Окно</value>
-  </data>
-  <data name="ResizeDirectionActionArgumentLocalized" xml:space="preserve">
-    <value>Направление изменения размера</value>
-  </data>
-  <data name="FocusDirectionActionArgumentLocalized" xml:space="preserve">
-    <value>Направление фокуса</value>
   </data>
   <data name="DirectionActionArgumentLocalized" xml:space="preserve">
     <value>Направление</value>
@@ -856,21 +835,6 @@
   <data name="TargetActionArgumentLocalized" xml:space="preserve">
     <value>Цель</value>
   </data>
-  <data name="IsFocusModeActionArgumentLocalized" xml:space="preserve">
-    <value>Режим фокусировки</value>
-  </data>
-  <data name="IsMaximizedActionArgumentLocalized" xml:space="preserve">
-    <value>Развернуто</value>
-  </data>
-  <data name="IsFullScreenActionArgumentLocalized" xml:space="preserve">
-    <value>Во весь экран</value>
-  </data>
-  <data name="SchemeNameActionArgumentLocalized" xml:space="preserve">
-    <value>Имя схемы</value>
-  </data>
-  <data name="TabColorActionArgumentLocalized" xml:space="preserve">
-    <value>Цвет вкладки</value>
-  </data>
   <data name="TitleActionArgumentLocalized" xml:space="preserve">
     <value>Название</value>
   </data>
@@ -880,29 +844,14 @@
   <data name="IndexActionArgumentLocalized" xml:space="preserve">
     <value>Индекс</value>
   </data>
-  <data name="RowsToScrollActionArgumentLocalized" xml:space="preserve">
-    <value>Строки для прокрутки</value>
-  </data>
   <data name="ColorActionArgumentLocalized" xml:space="preserve">
     <value>Цвет</value>
-  </data>
-  <data name="LaunchModeActionArgumentLocalized" xml:space="preserve">
-    <value>Режим запуска</value>
   </data>
   <data name="NameActionArgumentLocalized" xml:space="preserve">
     <value>Имя</value>
   </data>
-  <data name="KeyChordActionArgumentLocalized" xml:space="preserve">
-    <value>Аккорд клавиш</value>
-  </data>
   <data name="SourceActionArgumentLocalized" xml:space="preserve">
     <value>Источник</value>
-  </data>
-  <data name="UseCommandlineActionArgumentLocalized" xml:space="preserve">
-    <value>Использовать командную строку</value>
-  </data>
-  <data name="SwitcherModeActionArgumentLocalized" xml:space="preserve">
-    <value>Режим переключателя</value>
   </data>
   <data name="QueryUrlActionArgumentLocalized" xml:space="preserve">
     <value>URL-адрес запроса</value>
@@ -912,12 +861,6 @@
   </data>
   <data name="MonitorActionArgumentLocalized" xml:space="preserve">
     <value>Мониторинг</value>
-  </data>
-  <data name="ToggleVisibilityActionArgumentLocalized" xml:space="preserve">
-    <value>Изменить видимость</value>
-  </data>
-  <data name="DropdownDurationActionArgumentLocalized" xml:space="preserve">
-    <value>Длительность раскрывающегося списка</value>
   </data>
   <data name="IdActionArgumentLocalized" xml:space="preserve">
     <value>Идентификатор</value>
@@ -940,40 +883,10 @@
   <data name="BackgroundActionArgumentLocalized" xml:space="preserve">
     <value>Фон</value>
   </data>
-  <data name="MatchModeActionArgumentLocalized" xml:space="preserve">
-    <value>Режим соответствия</value>
-  </data>
-  <data name="StartingDirectoryActionArgumentLocalized" xml:space="preserve">
-    <value>Начальный каталог</value>
-  </data>
-  <data name="TabTitleActionArgumentLocalized" xml:space="preserve">
-    <value>Название вкладки</value>
-  </data>
-  <data name="ProfileIndexActionArgumentLocalized" xml:space="preserve">
-    <value>Индекс профиля</value>
-  </data>
   <data name="ProfileActionArgumentLocalized" xml:space="preserve">
     <value>Профиль</value>
   </data>
-  <data name="SuppressApplicationTitleActionArgumentLocalized" xml:space="preserve">
-    <value>Скрыть название приложения</value>
-  </data>
-  <data name="ColorSchemeActionArgumentLocalized" xml:space="preserve">
-    <value>Цветовая схема</value>
-  </data>
   <data name="ElevateActionArgumentLocalized" xml:space="preserve">
     <value>Повысить</value>
-  </data>
-  <data name="ReloadEnvironmentVariablesActionArgumentLocalized" xml:space="preserve">
-    <value>Перезагрузить переменные среды</value>
-  </data>
-  <data name="SplitDirectionActionArgumentLocalized" xml:space="preserve">
-    <value>Направление разделения</value>
-  </data>
-  <data name="SplitModeActionArgumentLocalized" xml:space="preserve">
-    <value>Режим разделения</value>
-  </data>
-  <data name="SplitSizeActionArgumentLocalized" xml:space="preserve">
-    <value>Размер разделения</value>
   </data>
 </root>
