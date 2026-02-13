@@ -4804,3 +4804,9 @@ void AdaptDispatch::SetOptionalFeatures(const til::enumset<OptionalFeature> feat
 {
     _optionalFeatures = features;
 }
+
+void Microsoft::Console::VirtualTerminal::AdaptDispatch::ReturnOscResponse(const std::wstring_view response)
+{
+    _ReturnOscResponse(response);
+}
+

@@ -190,6 +190,8 @@ namespace Microsoft::Console::VirtualTerminal
 
         void SetOptionalFeatures(const til::enumset<OptionalFeature> features) noexcept override;
 
+        void ReturnOscResponse(const std::wstring_view response) override;
+
     private:
         enum class Mode
         {
@@ -297,7 +299,9 @@ namespace Microsoft::Console::VirtualTerminal
 
         void _ReturnCsiResponse(const std::wstring_view response) const;
         void _ReturnDcsResponse(const std::wstring_view response) const;
+
         void _ReturnOscResponse(const std::wstring_view response) const;
+
 
         std::vector<uint8_t> _tabStopColumns;
         bool _initDefaultTabStops = true;

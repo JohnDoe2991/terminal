@@ -11,6 +11,8 @@
 #include "stateMachine.hpp"
 #include "../../types/inc/utils.hpp"
 
+#include <wincrypt.h>     // For CryptBinaryToStringW
+
 using namespace Microsoft::Console;
 using namespace Microsoft::Console::VirtualTerminal;
 
@@ -804,7 +806,53 @@ bool OutputStateMachineEngine::ActionOscDispatch(const size_t parameter, const s
     {
         std::wstring setClipboardContent;
         auto queryClipboard = false;
-        if (_GetOscSetClipboard(string, setClipboardContent, queryClipboard) && !queryClipboard)
+        if (_GetOscSetClipboard(string, setClipboardContent, queryClipboard))
+            if (queryClipboard)
+            {
+                //_dispatch->ReturnOscResponse(L"\033]52;c;SGVsbG8sIFdvcmxkIQ==\007");
+                if (!OpenClipboard(nullptr))
+                    break;
+
+                auto closer = wil::scope_exit([]() { CloseClipboard(); });
+
+                if (auto handle = GetClipboardData(CF_UNICODETEXT))
+                {
+                    wil::unique_hglobal_locked lock{ handle };
+                    auto str = static_cast<const wchar_t*>(lock.get());
+
+                    if (str)
+                    {
+                        // Convert wide string to UTF-8 bytes
+                        int sz = WideCharToMultiByte(CP_UTF8, 0, str, -1, nullptr, 0, nullptr, nullptr);
+                        if (sz > 1) // sz includes null terminator
+                        {
+                            std::string utf8(sz - 1, '\0');
+                            WideCharToMultiByte(CP_UTF8, 0, str, -1, &utf8[0], sz, nullptr, nullptr);
+
+                            // Use Windows CryptBinaryToStringW to base64 encode
+                            DWORD encodedLen = 0;
+                            const auto bytes = reinterpret_cast<const BYTE*>(utf8.data());
+
+                            // First call: get required size
+                            CryptBinaryToStringW(bytes, static_cast<DWORD>(utf8.size()), CRYPT_STRING_BASE64 | CRYPT_STRING_NOCRLF, nullptr, &encodedLen);
+
+                            if (encodedLen > 0)
+                            {
+                                std::wstring encoded(encodedLen - 1, L'\0'); // -1 for null terminator
+
+                                // Second call: actually encode
+                                CryptBinaryToStringW(bytes, static_cast<DWORD>(utf8.size()), CRYPT_STRING_BASE64 | CRYPT_STRING_NOCRLF, encoded.data(), &encodedLen);
+
+                                _dispatch->ReturnOscResponse(fmt::format(FMT_COMPILE(L"52;c;{}"), encoded));
+                                break;
+                            }
+                        }
+                    }
+                }
+
+                // Return empty clipboard response if nothing found
+                _dispatch->ReturnOscResponse(L"52;c;");
+            } else
         {
             _dispatch->SetClipboard(setClipboardContent);
         }
